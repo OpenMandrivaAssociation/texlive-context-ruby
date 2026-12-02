@@ -1,9 +1,9 @@
 Name:		texlive-context-ruby
 Version:	47085
-Release:	2
+Release:	3
 Summary:	Ruby annotations in ConTeXt
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/context/contrib/context-ruby
+URL:		https://ctan.org/pkg/context-ruby
 License:	PD
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/context-ruby.r%{version}.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/context-ruby.doc.r%{version}.tar.xz
